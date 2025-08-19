@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WildLife Explorer — Learn More</title>
+  <link rel="stylesheet" href="learn.css"/>
+  <script defer src="learn.js"></script>
+</head>
+<body class="dark page-learn">
+  <nav class="navbar glass" role="navigation" aria-label="Main">
+    <a class="brand" href="index.html">🐾 WildLife Explorer</a>
+    <ul class="nav" role="menubar">
+      <li role="none"><a role="menuitem" href="index.html">Home</a></li>
+      <li role="none"><a role="menuitem" class="active" href="learn.html">Learn More</a></li>
+      <li role="none"><a role="menuitem" href="why.html">Why Protect</a></li>
+            <li role="none"><a role="menuitem" href="funfacts.html">FunFacts</a></li>
+      <li role="none"><a role="menuitem" href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <!-- SUB HERO -->
+  <header class="sub-hero">
+    <div class="container">
+      <h1 class="glow">Explore by Category</h1>
+      <p class="lead">Flip cards for quick facts, click "More" for image & extended notes, use the search box, or jump by tabs below.</p>
+
+      <div class="filters">
+        <input id="search" class="input" type="search" placeholder="Search animals… (e.g., tiger, owl, shark)" aria-label="Search animals">
+        <div class="tabs" role="tablist" aria-label="Categories">
+          <button class="tab active" data-tab="mammals" role="tab" aria-selected="true">Mammals</button>
+          <button class="tab" data-tab="birds" role="tab" aria-selected="false">Birds</button>
+          <button class="tab" data-tab="reptiles" role="tab" aria-selected="false">Reptiles</button>
+          <button class="tab" data-tab="amphibians" role="tab" aria-selected="false">Amphibians</button>
+          <button class="tab" data-tab="invertebrates" role="tab" aria-selected="false">Invertebrates</button>
+          <button class="tab" data-tab="fish" role="tab" aria-selected="false">Fish</button>
+          <button class="tab" data-tab="more" role="tab" aria-selected="false">More Animals</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container long-read">
+    <!-- ===== CATEGORY WRAPPERS ===== -->
+    <!-- Mammals -->
+    <section class="category show" id="mammals" aria-label="Mammals">
+      <h2 class="section-title">Mammals</h2>
+      <div class="grid-4 gap-xl">
+        <!-- 1 -->
+        <article class="flip animal" data-name="Elephant" data-category="Mammals"
+                 
+                 data-notes="Largest land animal. Uses tusks to dig and defend. Communicates with low rumbles that travel far through ground.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/elephant.jpg" alt="Elephant">
+              <h3>Elephant</h3>
+              <p>Family bonds • Memory • Tusks</p>
+            </div>
+            <div class="flip-back">
+              <ul>
+                <li>Herbivore shaping forests & grasslands.</li>
+                <li>Matriarch leads the herd.</li>
+                <li>Trunks have ~40,000 muscles.</li>
+              </ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="flip animal" data-name="Tiger" data-category="Mammals"
+
+                 data-notes="Solitary apex predator. Unique stripe pattern per individual. Strong swimmer; hunts deer and wild boar.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/tiger.jpg" alt="Tiger">
+              <h3>Tiger</h3>
+              <p>Stealth • Stripes • Power</p>
+            </div>
+            <div class="flip-back">
+              <ul>
+                <li>Roar carries up to 3 km.</li>
+                <li>Ambush hunter, mostly nocturnal.</li>
+                <li>Key to controlling herbivores.</li>
+              </ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="flip animal" data-name="Blue Whale" data-category="Mammals"
+                
+                 data-notes="Largest animal ever known. Eats tiny krill with baleen plates. Calls are among the loudest on Earth.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/bluewhale.jpg" alt="Blue Whale">
+              <h3>Blue Whale</h3>
+              <p>Ocean giant • Baleen • Krill</p>
+            </div>
+            <div class="flip-back">
+              <ul>
+                <li>Heart ≈ small car in size.</li>
+                <li>Long migrations between feeding & breeding grounds.</li>
+                <li>Fertilizes oceans with nutrient-rich fecal plumes.</li>
+              </ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="flip animal" data-name="Bat" data-category="Mammals"
+                 data-notes="Only mammals capable of sustained flight. Echolocation to hunt insects and navigate in the dark. Critical pollinators in the tropics.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/bats.jpg" alt="Bat">
+              <h3>Bat</h3>
+              <p>Flight • Echolocation • Pest control</p>
+            </div>
+            <div class="flip-back">
+              <ul>
+                <li>Save farmers billions by eating pests.</li>
+                <li>Some species pollinate agave & durian.</li>
+                <li>Wings are modified hands.</li>
+              </ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Birds -->
+    <section class="category" id="birds" aria-label="Birds">
+      <h2 class="section-title">Birds</h2>
+      <div class="grid-4 gap-xl">
+        <article class="flip animal" data-name="Eagle" data-category="Birds"
+                 data-notes="Exceptional eyesight; aerial hunters; massive nests reused for years.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/eagle.jpg" alt="Eagle">
+              <h3>Eagle</h3>
+              <p>Vision • Speed • Talons</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Can spot prey from hundreds of meters.</li><li>Symbol of strength across cultures.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Penguin" data-category="Birds"
+                 data-notes="Flightless but elite swimmers. Dense feathers + social behavior help in harsh cold.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/penguib.jpg" alt="Penguin">
+              <h3>Penguin</h3>
+              <p>Dive • Huddle • Pebble gifts</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Males often gift pebbles for nests.</li><li>Use countershading for camouflage.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Parrot" data-category="Birds"
+                 data-notes="Intelligent vocal learners. Zygodactyl feet for climbing & manipulating objects.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/parrot.jpg" alt="Parrot">
+              <h3>Parrot</h3>
+              <p>Talkers • Seed dispersers</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Can live decades with proper care.</li><li>Excellent problem-solvers.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Owl" data-category="Birds"
+                 data-notes="Silent flight; rotates head up to 270°. Specialized feathers reduce noise while hunting.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/owl.jpg" alt="Owl">
+              <h3>Owl</h3>
+              <p>Silent wings • Night vision</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Asymmetrical ears for pinpoint hearing.</li><li>Great rodent control in farms.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reptiles -->
+    <section class="category" id="reptiles" aria-label="Reptiles">
+      <h2 class="section-title">Reptiles</h2>
+      <div class="grid-4 gap-xl">
+        <article class="flip animal" data-name="Crocodile" data-category="Reptiles"
+                 data-notes="Ambush hunters with powerful jaws. Attentive mothers guard nests & carry hatchlings.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/crocodile.jpg" alt="Crocodile">
+              <h3>Crocodile</h3>
+              <p>Armor • Bite force</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Ancient lineage over 80M years.</li><li>Can slow heartbeat to stay submerged.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Green Sea Turtle" data-category="Reptiles"
+                 data-notes="Long-distance migrant. Females return to natal beaches to nest. Helps keep seagrass beds healthy.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/turtle.jpg" alt="Green Sea Turtle">
+              <h3>Green Sea Turtle</h3>
+              <p>Migrations • Seagrass</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Temperature decides hatchling sex.</li><li>Faces threats from plastics & nets.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Komodo Dragon" data-category="Reptiles"
+                 data-notes="Largest lizard. Keen sense of smell; formidable hunters.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/komodo dragon.jpg" alt="Komodo Dragon">
+              <h3>Komodo Dragon</h3>
+              <p>Power • Strategy</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Can detect carrion from kilometers away.</li><li>Top predator on island ecosystems.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Chameleon" data-category="Reptiles"
+                 data-notes="Color shifts for communication & thermoregulation; eyes move independently.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/chameleon.jpg" alt="Chameleon">
+              <h3>Chameleon</h3>
+              <p>Color • Tongue snap</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Tongue can be longer than body.</li><li>360° field of view with turret eyes.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Amphibians -->
+    <section class="category" id="amphibians" aria-label="Amphibians">
+      <h2 class="section-title">Amphibians</h2>
+      <div class="grid-4 gap-xl">
+        <article class="flip animal" data-name="Poison Dart Frog" data-category="Amphibians"
+                 data-notes="Bright warning colors. Some species raise tadpoles in water-filled leaves.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/poison frog.jpg" alt="Poison Dart Frog">
+              <h3>Poison Dart Frog</h3>
+              <p>Color • Toxins</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Skin alkaloids sourced from diet.</li><li>Indicator species for ecosystem health.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Axolotl" data-category="Amphibians"
+                 data-notes="Remains aquatic; legendary regeneration of limbs and organs; key in medical studies.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/axolotlttll.jpg"alt="axolotl">
+              <h3>Axolotl</h3>
+              <p>Regeneration • Neoteny</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Native to lakes near Mexico City.</li><li>Threatened by habitat loss & invasives.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Salamander" data-category="Amphibians"
+                 data-notes="Moist skin; many depend on clean streams to breed; nocturnal insect hunters.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/salamander.jpg" alt="Salamander">
+              <h3>Salamander</h3>
+              <p>Stream guardian</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Sensitive to pollution; great bioindicators.</li><li>Some can regrow tails & jaws.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Glass Frog" data-category="Amphibians"
+                 data-notes="Transparent belly shows internal organs. Males guard eggs against predators and fungus.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/glass frog.jpg" alt="Glass Frog">
+              <h3>Glass Frog</h3>
+              <p>See-through belly</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Lives in humid cloud forests.</li><li>Noisy streams mask calls from predators.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Invertebrates -->
+    <section class="category" id="invertebrates" aria-label="Invertebrates">
+      <h2 class="section-title">Invertebrates</h2>
+      <div class="grid-4 gap-xl">
+        <article class="flip animal" data-name="Bee" data-category="Invertebrates"
+                 data-notes="Key pollinators for wild plants & crops; waggle dance communicates flower locations.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/bee.jpg" alt="Bee">
+              <h3>Bee</h3>
+              <p>Pollination engine</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Supports global food security.</li><li>Attracted to blue & UV patterns.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Octopus" data-category="Invertebrates"
+                 data-notes="Three hearts, blue blood, masters of camouflage, problem-solvers with remarkable memory.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/octo.jpg" alt="Octopus">
+              <h3>Octopus</h3>
+              <p>Brains • Camouflage</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Each arm has its own mini-brain.</li><li>Can squeeze through tiny gaps.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Butterfly" data-category="Invertebrates"
+                 data-notes="Undergo metamorphosis; adults taste with their feet; important pollinators and indicators of ecosystem health.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/butterfly.jpg" alt="Butterfly">
+              <h3>Butterfly</h3>
+              <p>Metamorphosis • UV vision</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Life stages: egg → larva → pupa → adult.</li><li>Many migrate long distances.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Mantis Shrimp" data-category="Invertebrates"
+                 data-notes="Super punch creates cavitation bubbles that flash with light; eyes see many color channels.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/mantis.jpg" alt="Mantis Shrimp">
+              <h3>Mantis Shrimp</h3>
+              <p>Shock punch • Vision</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Strikes can crack aquarium glass.</li><li>Inspires stronger composite materials.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Fish -->
+    <section class="category" id="fish" aria-label="Fish">
+      <h2 class="section-title">Fish</h2>
+      <div class="grid-4 gap-xl">
+        <article class="flip animal" data-name="Shark" data-category="Fish"
+                 data-notes="Ancient predators; electroreception; vital for balanced ocean food webs.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/shark.jpg" alt="Shark">
+              <h3>Shark</h3>
+              <p>Apex • Electroreception</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Some species glow in the dark.</li><li>Teeth are constantly replaced.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Clownfish" data-category="Fish"
+                 data-notes="Lives among anemones for protection; can change sex; forms monogamous pairs.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/clownfish.jpg" alt="Clownfish">
+              <h3>Clownfish</h3>
+              <p>Anemone partner</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Mucus prevents stings from anemone.</li><li>Guards eggs on rock near host.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Seahorse" data-category="Fish"
+                 data-notes="Males get pregnant and carry babies; masters of camouflage; swim upright.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/seahorse.jpg" alt="Seahorse">
+              <h3>Seahorse</h3>
+              <p>Male pregnancy</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Grip seagrass with tails.</li><li>Face threats from trawling & trade.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip animal" data-name="Archerfish" data-category="Fish"
+                 data-notes="Shoots jets of water to knock insects off branches with precise aim.">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="gallery/archerfish.jpg" alt="Archerfish">
+              <h3>Archerfish</h3>
+              <p>Water sniper</p>
+            </div>
+            <div class="flip-back">
+              <ul><li>Adjusts for light refraction to aim.</li><li>Team hunts in mangroves.</li></ul>
+              <button class="btn btn-small open-modal">More</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+ 
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-inner">
+      <button class="close-modal" aria-label="Close">×</button>
+      <img id="modal-img" alt="">
+      <h3 id="modal-title"></h3>
+      <p id="modal-notes"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="y"></span> WildLife Explorer</p></div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

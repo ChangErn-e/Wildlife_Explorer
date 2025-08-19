@@ -1,0 +1,153 @@
+/* ====== Base ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  min-height: 100%;
+  background: #0a0a0a;
+  color: #f5f5f5;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  background: rgba(20, 20, 20, 0.6);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar .brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar .nav {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar .nav a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav a:hover,
+.navbar .nav a.active {
+  color: #4fc3f7;
+}
+
+/* ====== Hero Section ====== */
+.sub-hero {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.sub-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: -1;
+}
+
+.sub-hero h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 0 0 15px #4fc3f7;
+}
+
+.sub-hero p.lead {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #e0e0e0;
+}
+
+/* ====== Containers ====== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* ====== Grid 3 for FunFacts ====== */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 1000px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ====== Cards ====== */
+.card {
+  background: rgba(30, 30, 30, 0.7);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: #4fc3f7;
+}
+
+.card p {
+  color: #ddd;
+}
+
+/* ====== Footer ====== */
+.footer {
+  padding: 1rem 0;
+  text-align: center;
+  background: #111;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: #bbb;
+  font-size: 0.9rem;
+}

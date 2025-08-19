@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WildLife Explorer — Feedback</title>
+  <link rel="stylesheet" href="feedback.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body class="dark page-feedback">
+  <nav class="navbar glass">
+    <a class="brand" href="index.html">🐾 WildLife Explorer</a>
+    <ul class="nav">
+      <li role="none"><a role="menuitem" href="index.html">Home</a></li>
+      <li role="none"><a role="menuitem" href="learn.html">Learn More</a></li>
+      <li role="none"><a role="menuitem" href="why.html">Why Protect</a></li>
+            <li role="none"><a role="menuitem" href="funfacts.html">FunFacts</a></li>
+      <li role="none"><a role="menuitem" class="active" href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+<header class="sub-hero">
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="gallery/jellyfish.mp4" type="video/mp4"/>
+    Your browser does not support the video tag.
+  </video>
+  <div class="overlay"></div>
+  <div class="container">
+    <h1 class="glow">Tell Us What To Improve</h1>
+    <p class="lead">We read every message. Feature requests, mistakes you spotted, or animals you love — send them in.</p>
+  </div>
+</header>
+
+
+  <main class="container">
+    <section class="grid-2 gap-xl">
+      <form id="feedbackForm" class="card form">
+        <div class="form-row">
+          <input id="name" type="text" placeholder="Name *" required>
+          <input id="email" type="email" placeholder="Email *" required>
+        </div>
+        <div class="form-row">
+          <select id="category" required>
+            <option value="">Favorite Category *</option>
+            <option>Mammals</option><option>Birds</option><option>Reptiles</option>
+            <option>Amphibians</option><option>Invertebrates</option><option>Fish</option><option>More</option>
+          </select>
+          <select id="rating" required>
+            <option value="">Rate Us *</option>
+            <option>★★★★★ Amazing</option>
+            <option>★★★★☆ Great</option>
+            <option>★★★☆☆ Good</option>
+            <option>★★☆☆☆ Ok</option>
+            <option>★☆☆☆☆ Needs work</option>
+          </select>
+        </div>
+        <textarea id="message" rows="7" placeholder="Your message, suggestions, or stories… *" required></textarea>
+        <label class="check"><input type="checkbox" id="agree" required> I agree to be contacted about my feedback.</label>
+        <button class="btn btn-primary" type="submit">Send Feedback</button>
+        <p id="thanks" class="muted mt-m" hidden>✅ Thanks! We’ve received your message.</p>
+      </form>
+
+      <aside class="card">
+        <h3>Tips for Great Feedback</h3>
+        <ul class="bullets">
+          <li>Tell us which page and section you’re talking about.</li>
+          <li>Suggest animals or categories we should add next.</li>
+          <li>Ask for printable PDFs or translations.</li>
+          <li>Report broken images or typos you see.</li>
+        </ul>
+        <hr class="divider">
+        <h3>What People Say</h3>
+        <p>“Best school project reference — the flip cards are 🔥.”</p>
+        <p>“Please add more Malaysian rainforest species!”</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="y"></span> WildLife Explorer</p></div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

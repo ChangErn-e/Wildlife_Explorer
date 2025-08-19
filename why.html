@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WildLife Explorer — Why Protect</title>
+  <link rel="stylesheet" href="why.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body class="dark page-why">
+  <nav class="navbar glass">
+    <a class="brand" href="index.html">🐾 WildLife Explorer</a>
+    <ul class="nav">
+      <li role="none"><a role="menuitem" href="index.html">Home</a></li>
+      <li role="none"><a role="menuitem" href="learn.html">Learn More</a></li>
+      <li role="none"><a role="menuitem" class="active" href="why.html">Why Protect</a></li>
+            <li role="none"><a role="menuitem" href="funfacts.html">FunFacts</a></li>
+      <li role="none"><a role="menuitem"  href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <header class="sub-hero">
+    <div class="container">
+      <h1 class="glow">Why Protect Animals?</h1>
+      <p class="lead">Not just cute faces. They stabilize ecosystems, fuel economies, and inspire science. Here’s the big picture.</p>
+    </div>
+  </header>
+
+  <!-- Counters -->
+  <section class="section container">
+    <div class="grid-3 gap-xl">
+      <div class="stat card">
+        <h2><span class="counter" data-target="1000000">0</span>+</h2>
+        <p>Species threatened by human activity</p>
+      </div>
+      <div class="stat card">
+        <h2><span class="counter" data-target="20000">0</span>+</h2>
+        <p>Known endangered species tracked globally</p>
+      </div>
+      <div class="stat card">
+        <h2><span class="counter" data-target="50">0</span>%</h2>
+        <p>Approx. forest loss over the last century</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep reasons -->
+  <main class="container long-read">
+    <section class="reason card">
+      <h2>Biodiversity = Resilience</h2>
+      <p>Variety in genes, species, and ecosystems acts like insurance. Diverse systems bounce back faster after fires, droughts, or disease. Predators, herbivores, decomposers, and pollinators weave a web of checks and balances.</p>
+      <ul class="bullets">
+        <li>Pollinators keep wildflowers and crops reproducing.</li>
+        <li>Predators prevent herbivore overgrazing.</li>
+        <li>Detritivores recycle nutrients into healthy soils.</li>
+      </ul>
+    </section>
+
+    <section class="reason card">
+      <h2>Ecosystem Services You Use Daily</h2>
+      <p>Wildlife purifies water, controls pests, disperses seeds, and even builds landscapes (hello, beavers!). Replacing those services with machines would be wildly expensive and less effective.</p>
+      <ul class="bullets">
+        <li>Bees: pollination for 1/3 of the food we eat.</li>
+        <li>Oysters: filter coastal waters, improving clarity.</li>
+        <li>Sharks: keep mid-level fish from overrunning reefs.</li>
+      </ul>
+    </section>
+
+    <section class="reason card">
+      <h2>Medicine & Innovation</h2>
+      <p>Nature is a library of solutions: venoms, enzymes, adhesives, and immune tricks. Animals have inspired painkillers, blood pressure meds, and surgical tech.</p>
+      <p>Protecting species protects tomorrow’s breakthroughs — extinction deletes knowledge forever.</p>
+    </section>
+
+    <section class="reason card">
+      <h2>Culture, Education & Ethics</h2>
+      <p>Animals power stories, symbols, and traditions. They teach empathy and responsibility. Ethically, sentient creatures deserve space to live and thrive.</p>
+    </section>
+
+    <section class="cta card">
+      <h3>How You Can Help</h3>
+      <ul class="bullets">
+        <li>Cut single-use plastics & recycle properly.</li>
+        <li>Support habitat restoration groups.</li>
+        <li>Choose sustainable seafood; reduce food waste.</li>
+        <li>Plant native species; create pollinator spots.</li>
+        <li>Share what you learn and vote science-first.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="y"></span> WildLife Explorer</p></div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
